@@ -4,46 +4,55 @@ Converts a String into a base64 string
 
 ## Syntax
 
-```powershell
-ConvertTo-Base64 -TextString <string> [-Encoding <System.Text.Encoding>]
+``` powershell
+ConvertTo-Base64 [-TextString] <String> [-Encoding <Encoding>] [<CommonParameters>]
 ```
 
 ## Description
 
-This cmdlet takes a string input and converts it into a base64 encoded string. It can also accept an optional encoding parameter to specify the character encoding to use for the conversion. By default, it uses UTF-8 encoding.
+This function converts a string into its base64 representation.
 
 ## Examples
 
 ### Example 1
 
-```powershell
-ConvertTo-Base64 -TextString 'Chuchichäschtli'
-```
-```
-Q2h1Y2hpY2jDpHNjaHRsaQ==
+``` powershell
+PS >  ConvertTo-Base64 'Chuchichäschtli'
 ```
 
 ### Example 2
 
-```powershell
-'Chuchichäschtli' | ConvertTo-Base64 -Encoding ([System.Text.Encoding]::Unicode)
-```
-```
-QwBoAHUAYwBoAGkAYwBoAOQAcwBjAGgAdABsAGkA
+``` powershell
+PS >  'Chuchichäschtli' | ConvertTo-Base64 -Encoding ([System.Text.Encoding]::Unicode)
 ```
 
 ## Parameters
 
-### -TextString
+### Base64String <String>
 
-- **Description**: The input string to be converted to base64.
-- **Type**: `string`
-- **Required**: Yes
+- Required?: true
+- Position?: 1
+- Default value: 
+- Accept pipeline input?: true (ByValue)
+- Aliases: 
+- Accept wildcard characters?: false
 
-### -Encoding
+### Encoding <Encoding>
 
-- **Description**: The character encoding to use for the conversion.
-- **Type**: `System.Text.Encoding`
-- **Required**: No
-- **Default**: UTF-8
+- Required?: false
+- Position?: named
+- Default value: [System.Text.Encoding]::Utf8
+- Accept pipeline input?: false
+- Aliases: 
+- Accept wildcard characters?: false
+
+### \<CommonParameters>
+This cmdlet supports the common parameters: Verbose, Debug,
+ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+OutBuffer, PipelineVariable, and OutVariable. For more information, see
+about_CommonParameters (https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## Return Value
+
+System.String
 

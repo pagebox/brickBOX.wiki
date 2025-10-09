@@ -4,45 +4,59 @@ Reverts a base64 string into text
 
 ## Syntax
 
-```powershell
-ConvertFrom-Base64 -Base64String <string> [-Encoding <System.Text.Encoding>]
+``` powershell
+ConvertFrom-Base64 [-Base64String] <String> [-Encoding <Encoding>] [<CommonParameters>]
 ```
 
 ## Description
 
-This cmdlet takes a base64 encoded string input and converts it back into a regular string. It can also accept an optional encoding parameter to specify the character encoding to use for the conversion. By default, it uses UTF-8 encoding.
+This function reverts a base64 encoded string back into its original text form.
 
 ## Examples
 
 ### Example 1
 
-```powershell
-ConvertFrom-Base64 -Base64String 'Q2h1Y2hpY2jDpHNjaHRsaQ=='
+``` powershell
+PS> ConvertFrom-Base64 'Q2h1Y2hpY2jDpHNjaHRsaQ'
 ```
+
 ```
 Chuchichäschtli
 ```
 
 ### Example 2
 
-```powershell
-'QwBoAHUAYwBoAGkAYwBoAOQAcwBjAGgAdABsAGkA' | ConvertFrom-Base64 -Encoding ([System.Text.Encoding]::Unicode)
-```
-```
-Chuchichäschtli
+``` powershell
+PS> 'QwBoAHUAYwBoAGkAYwBoAOQAcwBjAGgAdABsAGkA' | ConvertFrom-Base64 -Encoding ([System.Text.Encoding]::Unicode)
 ```
 
 ## Parameters
 
-### -Base64String
+### Base64String <String>
 
-- **Description**: The input base64 string to be converted back to text.
-- **Type**: `string`
-- **Required**: Yes
+- Required?: true
+- Position?: 1
+- Default value: 
+- Accept pipeline input?: true (ByValue)
+- Aliases: 
+- Accept wildcard characters?: false
 
-### -Encoding
+### Encoding <Encoding>
 
-- **Description**: The character encoding to use for the conversion.
-- **Type**: `System.Text.Encoding`
-- **Required**: No
-- **Default**: UTF-8
+- Required?: false
+- Position?: named
+- Default value: [System.Text.Encoding]::Utf8
+- Accept pipeline input?: false
+- Aliases: 
+- Accept wildcard characters?: false
+
+### \<CommonParameters>
+This cmdlet supports the common parameters: Verbose, Debug,
+ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+OutBuffer, PipelineVariable, and OutVariable. For more information, see
+about_CommonParameters (https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## Return Value
+
+System.String
+
