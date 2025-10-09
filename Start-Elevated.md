@@ -17,7 +17,9 @@ This function executes a PowerShell script or command with elevated rights.
 ### Example 1
 
 ``` powershell
-PS >  Start-Elevated notepad.exe
+PS> Start-Elevated 'notepad.exe'
+```
+```
 Runs notepad as administrator
 ```
 

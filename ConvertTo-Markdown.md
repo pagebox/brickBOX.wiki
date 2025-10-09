@@ -17,9 +17,8 @@ This function converts a PowerShell object to a Markdown table format.
 ### Example 1
 
 ``` powershell
-PS >  Get-Process | Where-Object {$_.mainWindowTitle} | Select-Object ID, Name, Path, Company | ConvertTo-Markdown
+PS> Get-Process | Where-Object {$_.mainWindowTitle} | Select-Object ID, Name, Path, Company | ConvertTo-Markdown
 ```
-
 ```
 This command gets all the processes that have a main window title, and it displays them in a Markdown table format with the process ID, Name, Path and Company.
 ```
@@ -27,21 +26,12 @@ This command gets all the processes that have a main window title, and it displa
 ### Example 2
 
 ``` powershell
-PS >  ConvertTo-Markdown (Get-Date)
+PS> ConvertTo-Markdown (Get-Date | Select-Object Date,DayOfYear,Ticks)
 ```
-
 ```
-This command converts a date object to Markdown table format
-```
-
-### Example 3
-
-``` powershell
-PS >  Get-Alias | Select Name, DisplayName | ConvertTo-Markdown
-```
-
-```
-This command displays the name and displayname of all the aliases for the current session in Markdown table format
+Date                | DayOfYear | Ticks
+------------------- | --------: | ------------------
+10/09/2025 00:00:00 |       282 | 638956442322968141
 ```
 
 ## Parameters

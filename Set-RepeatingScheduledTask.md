@@ -17,13 +17,13 @@ This function creates or recreates a Scheduled Task which executes a PowerShell 
 ### Example 1
 
 ``` powershell
-PS >  Set-RepeatingScheduledTask -ScriptFile (Get-Item '.\test.ps1') -User "$env:COMPUTERNAME\$env:USERNAME" -Password (Get-Secret 'localWS' $env:USERNAME)
+PS> Set-RepeatingScheduledTask -ScriptFile (Get-Item '.\test.ps1') -User "$env:COMPUTERNAME\$env:USERNAME" -Password (Get-Secret 'localWS' $env:USERNAME)
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  $params = @{
+PS> $params = @{
     ScriptFile = Get-Item '.\test.ps1'
     ScriptParam = '-ALL'
     User = "$env:COMPUTERNAME\$env:USERNAME"
@@ -32,9 +32,6 @@ PS >  $params = @{
     TaskPath = "\page\"
     RepetitionInterval = (New-TimeSpan -Hours 12)
 }
-```
-
-```
 Set-RepeatingScheduledTask @params
 ```
 

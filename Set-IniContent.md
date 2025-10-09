@@ -17,8 +17,8 @@ This function adds or updates key-value pairs in ini-files.
 ### Example 1
 
 ``` powershell
-PS >  $payload = Set-IniContent $payload 'color' 'red' 
-sets the color=red in an ini-like content of $payload.
+PS> $payload = Set-IniContent $payload 'color' 'red' 
+# sets the color=red in an ini-like content of $payload.
 ```
 
 ## Parameters

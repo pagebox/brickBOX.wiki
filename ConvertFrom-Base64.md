@@ -19,7 +19,6 @@ This function reverts a base64 encoded string back into its original text form.
 ``` powershell
 PS> ConvertFrom-Base64 'Q2h1Y2hpY2jDpHNjaHRsaQ'
 ```
-
 ```
 Chuchichäschtli
 ```
@@ -28,6 +27,9 @@ Chuchichäschtli
 
 ``` powershell
 PS> 'QwBoAHUAYwBoAGkAYwBoAOQAcwBjAGgAdABsAGkA' | ConvertFrom-Base64 -Encoding ([System.Text.Encoding]::Unicode)
+```
+```
+Chuchichäschtli
 ```
 
 ## Parameters

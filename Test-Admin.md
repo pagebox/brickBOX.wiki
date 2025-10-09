@@ -17,7 +17,10 @@ This function checks if the current script is running with administrator privile
 ### Example 1
 
 ``` powershell
-PS >  $isAdmin = Test-Admin
+PS> Test-Admin
+```
+```
+False
 ```
 
 ## Parameters

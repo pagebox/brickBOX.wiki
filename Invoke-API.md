@@ -17,29 +17,31 @@ This function simplifies Invoke-RestMethod calls for REST APIs.
 ### Example 1
 
 ``` powershell
-PS >  Invoke-API get "https://api.ipify.org?format=json"
+PS> Invoke-API get "https://api.ipify.org?format=json"
+```
+```
+ip
+--
+178.194.238.xxx
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  Invoke-API post "https://httpbin.org/post" -Payload '{"Id": 12345 }'
+PS> Invoke-API post "https://httpbin.org/post" -Payload '{"Id": 12345 }'
 ```
 
 ### Example 3
 
 ``` powershell
-PS >  $PSDefaultParameterValues = @{
+PS> $PSDefaultParameterValues = @{
     "Invoke-RestMethod:Headers"= @{
         'Accept' = "application/json"
         'Authorization' = "Basic $([Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("username:pa$$word")))"
     }
     "Invoke-RestMethod:ContentType"="application/json; charset=utf-8"
 }
-```
-
-```
-Invoke-API post "https://reqres.in/api/users" -Payload @"
+"Invoke-API post "https://reqres.in/api/users" -Payload @"
     {
         "name": "Julius User",
         "job": "leader"

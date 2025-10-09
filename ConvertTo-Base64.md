@@ -17,13 +17,19 @@ This function converts a string into its base64 representation.
 ### Example 1
 
 ``` powershell
-PS >  ConvertTo-Base64 'Chuchichäschtli'
+PS> ConvertTo-Base64 'Chuchichäschtli'
+```
+```
+Q2h1Y2hpY2jDpHNjaHRsaQ==
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  'Chuchichäschtli' | ConvertTo-Base64 -Encoding ([System.Text.Encoding]::Unicode)
+PS> 'Chuchichäschtli' | ConvertTo-Base64 -Encoding ([System.Text.Encoding]::Unicode)
+```
+```
+QwBoAHUAYwBoAGkAYwBoAOQAcwBjAGgAdABsAGkA
 ```
 
 ## Parameters

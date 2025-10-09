@@ -17,21 +17,19 @@ This function formats a number to a byte size value.
 ### Example 1
 
 ``` powershell
-PS >  Format-Bytes 2000
+PS> Format-Bytes 2000
 ```
-
 ```
-returns "1.95 KB"
+1.95 KB
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  2000 | Format-Bytes
+PS> 50000000 | Format-Bytes
 ```
-
 ```
-returns "1.95 KB"
+47.68 MB
 ```
 
 ## Parameters

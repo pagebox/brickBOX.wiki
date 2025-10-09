@@ -17,8 +17,7 @@ This function retrieves a secure string from the Windows registry under the HKCU
 ### Example 1
 
 ``` powershell
-PS >  $password = Get-Secret 'myProject' 'myPassword'
-Gets the password earlier saved from the registry and sets $password as SecureString
+PS> $password = Get-Secret 'myProject' 'myPassword'
 ```
 
 ## Parameters

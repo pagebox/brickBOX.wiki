@@ -18,7 +18,7 @@ The secret is stored in an encrypted format using PowerShell's ConvertFrom-Secur
 ### Example 1
 
 ``` powershell
-PS >  $password = Set-Secret 'myProject' 'SecretName' 'myPassword'
+PS> $password = Set-Secret 'myProject' 'SecretName' 'myPassword'
 ```
 
 ## Parameters

@@ -17,17 +17,16 @@ This function creates the content of the value for the 'Authorization' Property.
 ### Example 1
 
 ``` powershell
-PS >  Get-BasicAuthForHeader -username 'username' -password (ConvertTo-SecureString "password" -AsPlainText -Force)
+PS> Get-BasicAuthForHeader -username 'username' -password (ConvertTo-SecureString "password" -AsPlainText -Force)
 ```
-
 ```
-returns "Basic dXNlcm5hbWU6cGFzc3dvcmQ="
+Basic dXNlcm5hbWU6cGFzc3dvcmQ=
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  $PSDefaultParameterValues = @{
+PS> $PSDefaultParameterValues = @{
     "Invoke-RestMethod:Headers"= @{
         'Authorization' = Get-BasicAuthForHeader -username 'username' -password (ConvertTo-SecureString "password" -AsPlainText -Force)
     }

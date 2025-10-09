@@ -17,15 +17,15 @@ This function removes secure strings from the Windows registry under the HKCU hi
 ### Example 1
 
 ``` powershell
-PS >  Clear-Secret 'myProject' 'myPassword'
-Removes the 'myPassword' secret form the registry
+PS> Clear-Secret 'myProject' 'myPassword'
+# Removes the 'myPassword' secret form the registry
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  Clear-Secret 'myProject'
-Removes the whole project 'myProject' with all its secret form the registry
+PS> Clear-Secret 'myProject'
+# Removes the whole project 'myProject' with all its secret form the registry
 ```
 
 ## Parameters

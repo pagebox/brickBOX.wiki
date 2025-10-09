@@ -17,13 +17,13 @@ This function retrieves the latest write time of files within a specified folder
 ### Example 1
 
 ``` powershell
-PS >  Get-LatestWriteTime '.'
+PS> Get-LatestWriteTime '.'
 ```
 
 ### Example 2
 
 ``` powershell
-PS >  Get-LatestWriteTime '.' | Sort-Object DaysAgo -Descending | Out-GridView -OutputMode Single | Select-Object -ExpandProperty Folder | Set-Clipboard
+PS> Get-LatestWriteTime '.' | Sort-Object DaysAgo -Descending | Out-GridView -OutputMode Single | Select-Object -ExpandProperty Folder | Set-Clipboard
 ```
 
 ## Parameters
